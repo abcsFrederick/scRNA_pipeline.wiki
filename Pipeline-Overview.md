@@ -30,8 +30,8 @@ https://github.com/VCCRI/CIDR
 
 ## Silhouette Plots
 Silhouette plots are generated for each of the different cluster resolutions used in Seurat.
-<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Silhouette%201.png?raw=true" width="450">
-<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Silhouette%202.png?raw=true" width="450">
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Silhouette%201.png?raw=true" width="350">
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Silhouette%202.png?raw=true" width="350">
 
 ## Velocyto
 Velocyto is used to calculate the predicted change in gene expression
