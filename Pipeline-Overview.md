@@ -24,9 +24,9 @@ http://bioconductor.org/packages/release/bioc/html/scran.html
 ![Mitochondrial Filtering Plot](https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Mitochondrial%20Filtering.png?raw=true)
 <img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Filtering.png?raw=true" width="450">
 
-## CIDR
-Using the mitochondrial filtered data as input, CIDR is used to calculate the optimal number of PCs to use.
-https://github.com/VCCRI/CIDR
+## URD
+Using the mitochondrial filtered data as input, URD is used to calculate the optimal number of PCs to use.
+https://github.com/farrellja/URD
 
 ## Silhouette Plots
 Silhouette plots are generated for each of the different cluster resolutions used in Seurat.
