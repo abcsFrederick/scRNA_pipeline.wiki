@@ -46,5 +46,20 @@ https://github.com/BaderLab/scClustViz
 ## Cluster Profiler
 Cluster profiler is used to obtain the enriched KEGG Pathways and GO Biological Process categories for each cluster at each resolution.
 https://www.bioconductor.org/packages/release/bioc/html/clusterProfiler.html
-<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/clusterProfiler%20KEGG.png?raw=true" width="350">
-<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/clusterProfiler%20GO.png?raw=true" width="350">
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/clusterProfiler%20KEGG.png?raw=true" width="350" alt="KEGG Pathways categories">
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/clusterProfiler%20GO.png?raw=true" width="350" alt="GO Biological Process categories">
+
+## SingleR
+SingleR is used to annotate the cells in the sample with the inferred cell type.
+https://github.com/dviraran/SingleR
+
+Many graphics are generated during the process, including a box plot depicting the p-values for the different cell type labels, T-SNE plot with the cells labeled by cell type, heat maps of the cells with the cell type labels, and marker gene expression plots.
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/SingleR_Pvalue_Boxplot.png?raw=true" width="700" alt="Cell Type P-value Boxplot">
+
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/SingleR_TSNE.png?raw=true" width="350" alt="T-SNE Plot with Cell Labels">
+
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/SingleR_Heatmap.png?raw=true" width="350" alt="Cell Type Heatmap By Cluster">
+
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/B%20Pan.png?raw=true" height="180" alt="Example Gene Panel Marker">
+
+<img src="https://github.com/abcsFrederick/scRNA_pipeline/blob/master/docs/Macrophage.png?raw=true" height="180" alt="Example Gene Panel Marker 2">
